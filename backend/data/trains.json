@@ -1,0 +1,11 @@
+{
+  "trains": [
+    {
+      "id": "T1",
+      "origin": "S1",
+      "destination": "S3",
+      "scheduled_departure": "08:00",
+      "delay": 0
+    }
+  ]
+}

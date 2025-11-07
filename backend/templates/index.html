@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Railway Routing UI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>Railway Routing</h1>
+    <form id="routeForm">
+      <label for="start">Start Station:</label>
+      <input type="text" id="start" name="start" placeholder="e.g. delhi" required />
+      <label for="goal">Goal Station:</label>
+      <input type="text" id="goal" name="goal" placeholder="e.g. mumbai" required />
+      <label for="algorithm">Algorithm:</label>
+      <select id="algorithm" name="algorithm">
+        <option value="astar">A*</option>
+        <option value="ao_star">AO*</option>
+        <option value="dfs">DFS</option>
+        <option value="bfs">BFS</option>
+        <option value="hill_climb">Hill Climb</option>
+        <option value="delay_opt">Delay-Opt</option>
+      </select>
+      <button type="submit">Compute Route</button>
+    </form>
+
+    <h2>Current Route</h2>
+    <table id="currentRouteTable">
+      <thead>
+        <tr>
+          <th>Start</th><th>Goal</th><th>Departure</th><th>Arrival</th><th>Route</th><th>Delay</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="6">No data yet</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Optimized Route</h2>
+    <table id="optimalRouteTable">
+      <thead>
+        <tr>
+          <th>Start</th><th>Goal</th><th>Departure</th><th>Arrival</th><th>Optimal Route</th><th>Minimized Delay</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="6">No data yet</td></tr>
+      </tbody>
+    </table>
+
+    <div id="resultOutput"></div>
+  </div>
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

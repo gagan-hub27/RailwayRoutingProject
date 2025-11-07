@@ -1,0 +1,17 @@
+{
+  "stations": [
+    {"id":"delhi","name":"Station 1"},
+    {"id":"mumbai","name":"Station 2"},
+    {"id":"amritsar","name":"Station 3"}
+  ],
+  "tracks": [
+    {"from":"delhi","to":"mumbai","travel_time":10},
+    {"from":"mumbai","to":"amritsar","travel_time":15},
+    {"from":"delhi","to":"amritsar","travel_time":30}
+  ],
+  "schedules": [
+    {"station":"delhi","departure":"08:00"},
+    {"station":"mumbai","arrival":"08:10","departure":"08:12"},
+    {"station":"amritsar","arrival":"08:27"}
+  ]
+}
